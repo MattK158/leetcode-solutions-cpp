@@ -1,0 +1,216 @@
+@001
+{vector<int> a{1,2,3,1}; CHECK(Solution().containsDuplicate(a)==true);} {vector<int> a{1,2,3}; CHECK(!Solution().containsDuplicate(a));}
+@002
+CHECK(Solution().isAnagram("anagram","nagaram")); CHECK(!Solution().isAnagram("rat","car"));
+@003
+{vector<int> a{2,7,11,15}; CHECK((Solution().twoSum(a,9)==vector<int>{0,1}));} {vector<int> a{3,3}; CHECK((Solution().twoSum(a,6)==vector<int>{0,1}));}
+@004
+{vector<string> a{"eat","tea","tan","ate","nat","bat"}; CHECK(Solution().groupAnagrams(a).size()==3);}
+@005
+{vector<int> a{1,1,1,2,2,3}; auto r=Solution().topKFrequent(a,2); sort(r.begin(),r.end()); CHECK((r==vector<int>{1,2}));}
+@006
+{vector<string> a{"a#b","","12#x"}; Codec c; CHECK(c.decode(c.encode(a))==a);}
+@007
+{vector<int> a{1,2,3,4}; CHECK((Solution().productExceptSelf(a)==vector<int>{24,12,8,6}));} {vector<int> a{-1,1,0,-3,3}; CHECK((Solution().productExceptSelf(a)==vector<int>{0,0,9,0,0}));}
+@009
+{vector<int> a{100,4,200,1,3,2}; CHECK(Solution().longestConsecutive(a)==4);} {vector<int> a{0,3,7,2,5,8,4,6,0,1}; CHECK(Solution().longestConsecutive(a)==9);}
+@010
+CHECK(Solution().isPalindrome("A man, a plan, a canal: Panama")); CHECK(!Solution().isPalindrome("race a car")); CHECK(Solution().isPalindrome(" "));
+@012
+{vector<int> a{-1,0,1,2,-1,-4}; CHECK(Solution().threeSum(a).size()==2);} {vector<int> a{0,0,0,0}; CHECK(Solution().threeSum(a).size()==1);} {vector<int> a{-2,0,1,1,2}; CHECK(Solution().threeSum(a).size()==2);}
+@013
+{vector<int> a{1,8,6,2,5,4,8,3,7}; CHECK(Solution().maxArea(a)==49);}
+@014
+{vector<int> a{0,1,0,2,1,0,1,3,2,1,2,1}; CHECK(Solution().trap(a)==6);} {vector<int> a{4,2,0,3,2,5}; CHECK(Solution().trap(a)==9);}
+@015
+{vector<int> a{7,1,5,3,6,4}; CHECK(Solution().maxProfit(a)==5);}
+@016
+CHECK(Solution().lengthOfLongestSubstring("abcabcbb")==3); CHECK(Solution().lengthOfLongestSubstring("pwwkew")==3); CHECK(Solution().lengthOfLongestSubstring("abba")==2); CHECK(Solution().lengthOfLongestSubstring("")==0);
+@017
+CHECK(Solution().characterReplacement("ABAB",2)==4); CHECK(Solution().characterReplacement("AABABBA",1)==4);
+@018
+CHECK(Solution().checkInclusion("ab","eidbaooo")); CHECK(!Solution().checkInclusion("ab","eidboaoo"));
+@019
+CHECK(Solution().minWindow("ADOBECODEBANC","ABC")=="BANC"); CHECK(Solution().minWindow("a","aa")==""); CHECK(Solution().minWindow("a","a")=="a");
+@020
+{vector<int> a{1,3,-1,-3,5,3,6,7}; CHECK((Solution().maxSlidingWindow(a,3)==vector<int>{3,3,5,5,6,7}));}
+@021
+CHECK(Solution().isValid("()[]{}")); CHECK(!Solution().isValid("(]")); CHECK(!Solution().isValid("(")); CHECK(!Solution().isValid("]"));
+@022
+{MinStack s; s.push(-2); s.push(0); s.push(-3); CHECK(s.getMin()==-3); s.pop(); CHECK(s.top()==0); CHECK(s.getMin()==-2);}
+@023
+{vector<string> t{"10","6","9","3","+","-11","*","/","*","17","+","5","+"}; CHECK(Solution().evalRPN(t)==22);}
+@024
+CHECK(Solution().generateParenthesis(3).size()==5);
+@025
+{vector<int> a{73,74,75,71,69,72,76,73}; CHECK((Solution().dailyTemperatures(a)==vector<int>{1,1,4,2,1,1,0,0}));}
+@026
+{vector<int> p{10,8,0,5,3}, s{2,4,1,1,3}; CHECK(Solution().carFleet(12,p,s)==3);}
+@027
+{vector<int> a{2,1,5,6,2,3}; CHECK(Solution().largestRectangleArea(a)==10);} {vector<int> a{2,4}; CHECK(Solution().largestRectangleArea(a)==4);}
+@029
+{vector<vector<int>> m{{1,3,5,7},{10,11,16,20},{23,30,34,60}}; CHECK(Solution().searchMatrix(m,3)); CHECK(!Solution().searchMatrix(m,13));}
+@030
+{vector<int> a{3,6,7,11}; CHECK(Solution().minEatingSpeed(a,8)==4);} {vector<int> a{30,11,23,4,20}; CHECK(Solution().minEatingSpeed(a,6)==23);}
+@031
+{vector<int> a{3,4,5,1,2}; CHECK(Solution().findMin(a)==1);} {vector<int> a{11,13,15,17}; CHECK(Solution().findMin(a)==11);}
+@032
+{vector<int> a{4,5,6,7,0,1,2}; CHECK(Solution().search(a,0)==4); CHECK(Solution().search(a,3)==-1);} {vector<int> a{3,1}; CHECK(Solution().search(a,1)==1);}
+@033
+{TimeMap t; t.set("foo","bar",1); CHECK(t.get("foo",1)=="bar"); CHECK(t.get("foo",3)=="bar"); t.set("foo","bar2",4); CHECK(t.get("foo",4)=="bar2"); CHECK(t.get("foo",0)=="");}
+@034
+{vector<int> a{1,3}, b{2}; CHECK(Solution().findMedianSortedArrays(a,b)==2.0);} {vector<int> a{1,2}, b{3,4}; CHECK(Solution().findMedianSortedArrays(a,b)==2.5);} {vector<int> a{}, b{1}; CHECK(Solution().findMedianSortedArrays(a,b)==1.0);}
+@037
+{ListNode* h=mk({1,2,3,4,5}); Solution().reorderList(h); CHECK((tov(h)==vector<int>{1,5,2,4,3}));}
+@038
+{CHECK((tov(Solution().removeNthFromEnd(mk({1,2,3,4,5}),2))==vector<int>{1,2,3,5})); CHECK(tov(Solution().removeNthFromEnd(mk({1}),1)).empty());}
+@040
+{CHECK((tov(Solution().addTwoNumbers(mk({9,9,9}),mk({1})))==vector<int>{0,0,0,1}));}
+@042
+{vector<int> a{1,3,4,2,2}; CHECK(Solution().findDuplicate(a)==2);} {vector<int> a{3,1,3,4,2}; CHECK(Solution().findDuplicate(a)==3);}
+@043
+{LRUCache c(2); c.put(1,1); c.put(2,2); CHECK(c.get(1)==1); c.put(3,3); CHECK(c.get(2)==-1); c.put(4,4); CHECK(c.get(1)==-1); CHECK(c.get(3)==3); CHECK(c.get(4)==4);}
+@044
+{vector<ListNode*> l{mk({1,4,5}),mk({1,3,4}),mk({2,6})}; CHECK((tov(Solution().mergeKLists(l))==vector<int>{1,1,2,3,4,4,5,6}));}
+@045
+{CHECK((tov(Solution().reverseKGroup(mk({1,2,3,4,5}),2))==vector<int>{2,1,4,3,5})); CHECK((tov(Solution().reverseKGroup(mk({1,2,3,4,5}),3))==vector<int>{3,2,1,4,5}));}
+@048
+{TreeNode* t=new TreeNode(1,new TreeNode(2,new TreeNode(4),new TreeNode(5)),new TreeNode(3)); CHECK(Solution().diameterOfBinaryTree(t)==3);}
+@056
+{CHECK(Solution().isValidBST(new TreeNode(2,new TreeNode(1),new TreeNode(3)))); CHECK(!Solution().isValidBST(new TreeNode(5,new TreeNode(1),new TreeNode(4,new TreeNode(3),new TreeNode(6))))); CHECK(Solution().isValidBST(new TreeNode(INT_MAX)));}
+@058
+{vector<int> p{3,9,20,15,7}, i{9,3,15,20,7}; TreeNode* t=Solution().buildTree(p,i); CHECK(t->val==3 && t->left->val==9 && t->right->left->val==15);}
+@059
+{CHECK(Solution().maxPathSum(new TreeNode(-10,new TreeNode(9),new TreeNode(20,new TreeNode(15),new TreeNode(7))))==42); CHECK(Solution().maxPathSum(new TreeNode(-3))==-3);}
+@060
+{Codec c; TreeNode* t=new TreeNode(1,new TreeNode(2),new TreeNode(3,new TreeNode(-4),new TreeNode(5))); CHECK(c.serialize(c.deserialize(c.serialize(t)))==c.serialize(t)); CHECK(c.deserialize(c.serialize(nullptr))==nullptr);}
+@061
+{Trie t; t.insert("apple"); CHECK(t.search("apple")); CHECK(!t.search("app")); CHECK(t.startsWith("app")); t.insert("app"); CHECK(t.search("app"));}
+@062
+{WordDictionary w; w.addWord("bad"); w.addWord("dad"); w.addWord("mad"); CHECK(!w.search("pad")); CHECK(w.search("bad")); CHECK(w.search(".ad")); CHECK(w.search("b.."));}
+@063
+{vector<vector<char>> b{{'o','a','a','n'},{'e','t','a','e'},{'i','h','k','r'},{'i','f','l','v'}}; vector<string> w{"oath","pea","eat","rain"}; auto r=Solution().findWords(b,w); sort(r.begin(),r.end()); CHECK((r==vector<string>{"eat","oath"}));}
+@064
+{vector<int> a{4,5,8,2}; KthLargest k(3,a); CHECK(k.add(3)==4); CHECK(k.add(5)==5); CHECK(k.add(10)==5); CHECK(k.add(9)==8);}
+@068
+{vector<char> t{'A','A','A','B','B','B'}; CHECK(Solution().leastInterval(t,2)==8); CHECK(Solution().leastInterval(t,0)==6);}
+@069
+{Twitter t; t.postTweet(1,5); CHECK((t.getNewsFeed(1)==vector<int>{5})); t.follow(1,2); t.postTweet(2,6); CHECK((t.getNewsFeed(1)==vector<int>{6,5})); t.unfollow(1,2); CHECK((t.getNewsFeed(1)==vector<int>{5}));}
+@070
+{MedianFinder m; m.addNum(1); m.addNum(2); CHECK(m.findMedian()==1.5); m.addNum(3); CHECK(m.findMedian()==2.0);}
+@072
+{vector<int> c{2,3,6,7}; CHECK(Solution().combinationSum(c,7).size()==2);} {vector<int> c{2,3,5}; CHECK(Solution().combinationSum(c,8).size()==3);}
+@074
+{vector<int> a{1,2,2}; CHECK(Solution().subsetsWithDup(a).size()==6);}
+@075
+{vector<int> c{10,1,2,7,6,1,5}; CHECK(Solution().combinationSum2(c,8).size()==4);}
+@076
+{vector<vector<char>> b{{'A','B','C','E'},{'S','F','C','S'},{'A','D','E','E'}}; CHECK(Solution().exist(b,"ABCCED")); CHECK(!Solution().exist(b,"ABCB"));}
+@077
+CHECK(Solution().partition("aab").size()==2);
+@079
+CHECK(Solution().solveNQueens(4).size()==2); CHECK(Solution().solveNQueens(8).size()==92);
+@083
+{vector<vector<int>> h{{1,2,2,3,5},{3,2,3,4,4},{2,4,5,3,1},{6,7,1,4,5},{5,1,1,2,4}}; CHECK(Solution().pacificAtlantic(h).size()==7);}
+@084
+{vector<vector<char>> b{{'X','X','X','X'},{'X','O','O','X'},{'X','X','O','X'},{'X','O','X','X'}}; Solution().solve(b); CHECK(b[1][1]=='X' && b[3][1]=='O');}
+@085
+{vector<vector<int>> g{{2,1,1},{1,1,0},{0,1,1}}; CHECK(Solution().orangesRotting(g)==4);} {vector<vector<int>> g{{2,1,1},{0,1,1},{1,0,1}}; CHECK(Solution().orangesRotting(g)==-1);} {vector<vector<int>> g{{0}}; CHECK(Solution().orangesRotting(g)==0);}
+@087
+{vector<vector<int>> p{{1,0},{0,1}}; CHECK(!Solution().canFinish(2,p));}
+@089
+{vector<vector<int>> e{{1,2},{1,3},{2,3}}; CHECK((Solution().findRedundantConnection(e)==vector<int>{2,3}));}
+@091
+{vector<vector<int>> e{{0,1},{0,2},{0,3},{1,4}}; CHECK(Solution().validTree(5,e));} {vector<vector<int>> e{{0,1},{1,2},{2,3},{1,3},{1,4}}; CHECK(!Solution().validTree(5,e));}
+@092
+{vector<string> w{"hot","dot","dog","lot","log","cog"}; CHECK(Solution().ladderLength("hit","cog",w)==5);}
+@093
+{vector<vector<string>> t{{"JFK","SFO"},{"JFK","ATL"},{"SFO","ATL"},{"ATL","JFK"},{"ATL","SFO"}}; CHECK((Solution().findItinerary(t)==vector<string>{"JFK","ATL","JFK","SFO","ATL","SFO"}));} {vector<vector<string>> t{{"JFK","KUL"},{"JFK","NRT"},{"NRT","JFK"}}; CHECK((Solution().findItinerary(t)==vector<string>{"JFK","NRT","JFK","KUL"}));}
+@094
+{vector<vector<int>> p{{0,0},{2,2},{3,10},{5,2},{7,0}}; CHECK(Solution().minCostConnectPoints(p)==20);}
+@095
+{vector<vector<int>> t{{2,1,1},{2,3,1},{3,4,1}}; CHECK(Solution().networkDelayTime(t,4,2)==2);}
+@096
+{vector<vector<int>> g{{0,1,2,3,4},{24,23,22,21,5},{12,13,14,15,16},{11,17,18,19,20},{10,9,8,7,6}}; CHECK(Solution().swimInWater(g)==16);}
+@097
+{vector<string> w{"wrt","wrf","er","ett","rftt"}; CHECK(Solution().alienOrder(w)=="wertf");} {vector<string> w{"abc","ab"}; CHECK(Solution().alienOrder(w)=="");} {vector<string> w{"z","x","z"}; CHECK(Solution().alienOrder(w)=="");}
+@098
+{vector<vector<int>> f{{0,1,100},{1,2,100},{2,0,100},{1,3,600},{2,3,200}}; CHECK(Solution().findCheapestPrice(4,f,0,3,1)==700);}
+@100
+{vector<int> c{10,15,20}; CHECK(Solution().minCostClimbingStairs(c)==15);} {vector<int> c{1,100,1,1,1,100,1,1,100,1}; CHECK(Solution().minCostClimbingStairs(c)==6);}
+@102
+{vector<int> a{2,3,2}; CHECK(Solution().rob(a)==3);} {vector<int> a{1,2,3,1}; CHECK(Solution().rob(a)==4);}
+@103
+CHECK(Solution().longestPalindrome("cbbd")=="bb"); CHECK(Solution().longestPalindrome("babad").size()==3);
+@104
+CHECK(Solution().countSubstrings("aaa")==6);
+@105
+CHECK(Solution().numDecodings("226")==3); CHECK(Solution().numDecodings("06")==0); CHECK(Solution().numDecodings("10")==1);
+@106
+{vector<int> c{1,2,5}; CHECK(Solution().coinChange(c,11)==3);} {vector<int> c{2}; CHECK(Solution().coinChange(c,3)==-1);}
+@107
+{vector<int> a{2,3,-2,4}; CHECK(Solution().maxProduct(a)==6);} {vector<int> a{-2,3,-4}; CHECK(Solution().maxProduct(a)==24);}
+@108
+{vector<string> d{"cats","dog","sand","and","cat"}; CHECK(!Solution().wordBreak("catsandog",d));} {vector<string> d{"apple","pen"}; CHECK(Solution().wordBreak("applepenapple",d));}
+@109
+{vector<int> a{10,9,2,5,3,7,101,18}; CHECK(Solution().lengthOfLIS(a)==4);}
+@110
+{vector<int> a{1,5,11,5}; CHECK(Solution().canPartition(a));} {vector<int> a{1,2,3,5}; CHECK(!Solution().canPartition(a));}
+@111
+CHECK(Solution().uniquePaths(3,7)==28);
+@113
+{vector<int> p{1,2,3,0,2}; CHECK(Solution().maxProfit(p)==3);} {vector<int> p{1}; CHECK(Solution().maxProfit(p)==0);}
+@114
+{vector<int> c{1,2,5}; CHECK(Solution().change(5,c)==4);}
+@115
+{vector<int> a{1,1,1,1,1}; CHECK(Solution().findTargetSumWays(a,3)==5);} {vector<int> a{100}; CHECK(Solution().findTargetSumWays(a,-200)==0);}
+@116
+CHECK(Solution().isInterleave("aabcc","dbbca","aadbbcbcac")); CHECK(!Solution().isInterleave("aabcc","dbbca","aadbbbaccc"));
+@117
+{vector<vector<int>> m{{9,9,4},{6,6,8},{2,1,1}}; CHECK(Solution().longestIncreasingPath(m)==4);}
+@118
+CHECK(Solution().numDistinct("rabbbit","rabbit")==3); CHECK(Solution().numDistinct("babgbag","bag")==5);
+@119
+CHECK(Solution().minDistance("horse","ros")==3); CHECK(Solution().minDistance("intention","execution")==5);
+@120
+{vector<int> a{3,1,5,8}; CHECK(Solution().maxCoins(a)==167);}
+@121
+CHECK(!Solution().isMatch("aa","a")); CHECK(Solution().isMatch("aa","a*")); CHECK(Solution().isMatch("ab",".*")); CHECK(Solution().isMatch("aab","c*a*b")); CHECK(!Solution().isMatch("mississippi","mis*is*p*."));
+@124
+{vector<int> a{2,3,1,1,4}; CHECK(Solution().jump(a)==2);} {vector<int> a{0}; CHECK(Solution().jump(a)==0);}
+@125
+{vector<int> g{1,2,3,4,5}, c{3,4,5,1,2}; CHECK(Solution().canCompleteCircuit(g,c)==3);}
+@126
+{vector<int> h{1,2,3,6,2,3,4,7,8}; CHECK(Solution().isNStraightHand(h,3));}
+@128
+CHECK((Solution().partitionLabels("ababcbacadefegdehijhklij")==vector<int>{9,7,8}));
+@129
+CHECK(Solution().checkValidString("(*))")); CHECK(!Solution().checkValidString("(((*)")); CHECK(Solution().checkValidString("(*)"));
+@130
+{vector<vector<int>> iv{{1,2},{3,5},{6,7},{8,10},{12,16}}; vector<int> n{4,8}; CHECK((Solution().insert(iv,n)==vector<vector<int>>{{1,2},{3,10},{12,16}}));}
+@131
+{vector<vector<int>> iv{{1,3},{2,6},{8,10},{15,18}}; CHECK(Solution().merge(iv).size()==3);}
+@132
+{vector<vector<int>> iv{{1,2},{2,3},{3,4},{1,3}}; CHECK(Solution().eraseOverlapIntervals(iv)==1);}
+@134
+{vector<vector<int>> iv{{0,30},{5,10},{15,20}}; CHECK(Solution().minMeetingRooms(iv)==2);} {vector<vector<int>> iv{{1,5},{5,10}}; CHECK(Solution().minMeetingRooms(iv)==1);}
+@135
+{vector<vector<int>> iv{{1,4},{2,4},{3,6},{4,4}}; vector<int> q{2,3,4,5}; CHECK((Solution().minInterval(iv,q)==vector<int>{3,3,1,4}));}
+@137
+{vector<vector<int>> m{{1,2,3,4},{5,6,7,8},{9,10,11,12}}; CHECK((Solution().spiralOrder(m)==vector<int>{1,2,3,4,8,12,11,10,9,5,6,7}));}
+@138
+{vector<vector<int>> m{{0,1,2,0},{3,4,5,2},{1,3,1,5}}; Solution().setZeroes(m); CHECK((m==vector<vector<int>>{{0,0,0,0},{0,4,5,0},{0,3,1,0}}));} {vector<vector<int>> m{{1,1,1},{1,0,1},{1,1,1}}; Solution().setZeroes(m); CHECK((m==vector<vector<int>>{{1,0,1},{0,0,0},{1,0,1}}));}
+@139
+CHECK(Solution().isHappy(19)); CHECK(!Solution().isHappy(2)); CHECK(Solution().isHappy(1));
+@141
+CHECK(fabs(Solution().myPow(2.0,-2)-0.25)<1e-9); CHECK(fabs(Solution().myPow(1.0,INT_MIN)-1.0)<1e-9);
+@142
+CHECK(Solution().multiply("123","456")=="56088"); CHECK(Solution().multiply("0","52")=="0");
+@143
+{DetectSquares d; d.add({3,10}); d.add({11,2}); d.add({3,2}); CHECK(d.count({11,10})==1); CHECK(d.count({14,8})==0); d.add({11,2}); CHECK(d.count({11,10})==2);}
+@147
+CHECK(Solution().reverseBits(43261596u)==964176192u);
+@149
+CHECK(Solution().getSum(-2,3)==1); CHECK(Solution().getSum(-5,-7)==-12);
+@150
+CHECK(Solution().reverse(123)==321); CHECK(Solution().reverse(-123)==-321); CHECK(Solution().reverse(1534236469)==0);

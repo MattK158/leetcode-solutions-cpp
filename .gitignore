@@ -1,0 +1,7 @@
+*.o
+*.out
+a.out
+/build/
+.vscode/
+.idea/
+__pycache__/
